@@ -8,18 +8,19 @@ I build Earth Observation processing pipelines and deploy geospatial AI on const
 
 At **Little Place Labs**, I designed and built **Orbitfy PrepStream**, the Orbitfy Suite's onboard preprocessing engine, and led technical integrations for missions including **Loft Orbital YAM-6** and **TakeMe2Space OrbitLab**. My experience includes multispectral, hyperspectral and SAR processing, containerised deployment, and adapting software to different onboard compute environments.
 
-I currently lead Earth Observation and hydrology work at **Rajmi Geoexploration & Engineering**, combining remote sensing with terrain analysis, flood studies and infrastructure applications. This includes leading development of SAR/InSAR deformation-monitoring capabilities. My earlier civil and geotechnical engineering background helps me connect geospatial outputs to practical engineering questions.
+I currently lead Earth Observation and hydrology work at **Rajmi Geoexplorations & Engineering**, combining remote sensing with terrain analysis, flood studies and infrastructure applications. This includes leading development of SAR/InSAR deformation-monitoring capabilities. My earlier civil and geotechnical engineering background helps me connect geospatial outputs to practical engineering questions.
 
 ## Selected projects
 
-These new, AI-assisted portfolio implementations include reproducible **synthetic demonstrations**, automated tests and GitHub Actions. Each repository explains its methods, assumptions and validation limits. The inference example measures an untrained model on CPU; it does not claim trained-model accuracy or flight-hardware performance.
+I built these with AI assistance. Each one is tested on **real data**, runs automated tests on GitHub, and says what it does not cover.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [EO Data Pipeline](https://github.com/Abbas47/eo-data-pipeline) | Windowed processing of existing Sentinel-2 L2A bands, cloud/nodata masking, NDVI and georeferenced COG/Zarr exports |
-| [Edge EO Benchmark](https://github.com/Abbas47/edge-eo-benchmark) | ONNX inference timing, independent NumPy numerical checks and reproducible benchmark reports |
-| [Flood & Terrain Lab](https://github.com/Abbas47/flood-terrain-lab) | DEM conditioning, D8 catchments, SCS-CN event runoff and DEM comparison with separate selection/holdout samples |
-| [InSAR Time-Series Lab](https://github.com/Abbas47/insar-timeseries-lab) | Analysis of existing LOS displacement products: quality filtering, reference subtraction, trend/seasonal fitting and formal uncertainty |
+| Project | What it does | Result on real data |
+| --- | --- | --- |
+| [EO Data Pipeline](https://github.com/Abbas47/eo-data-pipeline) | Sentinel-2 bands to cloud-masked NDVI as COG and Zarr | A full tile over Indore in 0.18 GB of memory, against 3.2 GB when loaded whole |
+| [Edge EO Benchmark](https://github.com/Abbas47/edge-eo-benchmark) | Accuracy, speed and memory of ONNX models on CPU, CUDA and TensorRT | On an RTX 2060 with TensorRT, FP16 doubled batch throughput with no accuracy loss; standard INT8 files failed silently |
+| [Flood & Terrain Lab](https://github.com/Abbas47/flood-terrain-lab) | Catchments from elevation models and runoff from storms | Logan River basin: 558.5 km², against 554.3 km² from the USGS |
+| [InSAR Time-Series Lab](https://github.com/Abbas47/insar-timeseries-lab) | Velocity, seasonality and uncertainty from displacement products | Ancona landslide: median difference of 0.03 mm/year from the published velocities |
+| [Geospatial Functions](https://github.com/Abbas47/geospatial-functions) | Scripts to download, check, convert, tile, label and measure satellite images | Downloads only the area you need: 13 MB instead of 481 MB for 10 x 10 km |
 
 ## Technical experience
 
