@@ -21,6 +21,7 @@ I built these with AI assistance. Each one is tested on **real data**, runs auto
 | [Flood & Terrain Lab](https://github.com/Abbas47/flood-terrain-lab) | Catchments from elevation models and runoff from storms | Logan River basin: 558.5 km², against 554.3 km² from the USGS |
 | [InSAR Time-Series Lab](https://github.com/Abbas47/insar-timeseries-lab) | Velocity, seasonality and uncertainty from displacement products | Ancona landslide: median difference of 0.03 mm/year from the published velocities |
 | [Deforestation in Brazil](https://github.com/Abbas47/Deforestation-Analysis-Brazil) | Forest loss and new cropland in six biomes, comparing Global Forest Watch and MapBiomas at 30 m on Google Earth Engine | MapBiomas clearing within 0.001% of the official national figures for every year from 2010 to 2023 |
+| [Forest Height from Space](https://github.com/Abbas47/forest-height-ml) | Forest height from Sentinel-1 and Sentinel-2, learned from 58,000 GEDI laser footprints and tested on 38,000 in a region the model never saw | Typical error of 4.8 m in unseen parts of central India and 7.8 m in the Western Ghats |
 | [Geo Web App](https://github.com/Abbas47/geoweb-app) | Answers spatial questions about Indore, typed in plain English, on a map | 49 hospitals within 2 km of Rajwada, the same as a separate calculation |
 | [Geospatial Functions](https://github.com/Abbas47/geospatial-functions) | Scripts to download, check, convert, tile, label and measure satellite images | Downloads only the area you need: 13 MB instead of 481 MB for 10 x 10 km |
 
