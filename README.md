@@ -37,7 +37,7 @@ I built these with AI assistance. Each one is tested on **real data**, runs auto
 
 First author of *Integrating Remote Sensing and Street View Imagery for Mapping Slums* (ISPRS International Journal of Geo-Information, 2022), combining satellite and street-level imagery through deep learning.
 
-[Read the publication](https://doi.org/10.3390/ijgi11120631) · [Explore the thesis repository](https://github.com/Abbas47/Intergrating-Remote-Sensing-and-Street-View-Imagery-to-Map-Slum)
+[Read the publication](https://doi.org/10.3390/ijgi11120631) · [Explore the code](https://github.com/Abbas47/slum-mapping-street-view)
 
 ## Connect
 
