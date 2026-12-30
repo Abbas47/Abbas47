@@ -4,11 +4,11 @@
 
 ## About me
 
-I build Earth Observation processing pipelines and deploy geospatial AI on constrained hardware. My work connects satellite imagery, scientific processing and software engineering, from EO data preparation to mission integration and operational applications.
+I write software that turns raw satellite data into images people can use, and I make it run on small computers, including ones in orbit.
 
-At **Little Place Labs**, I designed and built **Orbitfy PrepStream**, the Orbitfy Suite's onboard preprocessing engine, and led technical integrations for missions including **Loft Orbital YAM-6** and **TakeMe2Space OrbitLab**. My experience includes multispectral, hyperspectral and SAR processing, containerised deployment, and adapting software to different onboard compute environments.
+At **Little Place Labs**, I designed and built **Orbitfy PrepStream**, the Orbitfy Suite's onboard preprocessing engine, and led technical integrations for missions including **Loft Orbital YAM-6** and **TakeMe2Space OrbitLab**. I worked with multispectral, hyperspectral and SAR data, and packaged the software in containers for several kinds of onboard computer.
 
-I currently lead Earth Observation and hydrology work at **Rajmi Geoexplorations & Engineering**, combining remote sensing with terrain analysis, flood studies and infrastructure applications. This includes leading development of SAR/InSAR deformation-monitoring capabilities. My earlier civil and geotechnical engineering background helps me connect geospatial outputs to practical engineering questions.
+I currently lead Earth Observation and hydrology work at **Rajmi Geoexplorations & Engineering**, mostly flood and terrain studies. I also lead the development of our SAR/InSAR work on ground deformation. I started out in civil and geotechnical engineering.
 
 ## Selected projects
 
